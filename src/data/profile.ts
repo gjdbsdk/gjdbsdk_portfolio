@@ -183,6 +183,19 @@ export const PROFILE = {
       tags: ["FastAPI", "React", "YOLO11", "WebSockets", "Monorepo"],
       githubUrl: "https://github.com/gjdbsdk/cammoji_project.git",
     },
+    {
+      id: "below-the-glass",
+      title: "Below The Glass",
+      category: ["Game"],
+      highlight: "Unity 3D 내러티브 스텔스·탈출 게임",
+      thumbnail: "/images/develop/BelowTheGlass.png",
+      description:
+        "살아있는 물고기가 멸종했다고 믿어지는 세계에서 수집가의 아쿠아리움에 잠입해 진실을 마주하는 3D 내러티브 스텔스·탈출 게임. NavMesh·GuardAI 기반 순찰 회피, Render Texture 미니맵, 인트로 가이드 및 컷신 스킵, 타임라인 분기형 이중 엔딩(탈출/해방)을 구현함",
+      tags: ["Unity", "C#", "Timeline", "NavMesh", "WebGL"],
+      githubUrl: "https://github.com/gjdbsdk/boidLeader.git",
+      liveUrl:
+        "http://203.252.213.209:5050/play/6b2878e35e666c1c3ff8482e?year=2026&semester=2&id=20240960",
+    },
   ] as Project[],
 
   designWorks: [
@@ -257,6 +270,29 @@ export const PROFILE = {
         "Digital Art",
         "IP",
       ],
+    },
+    {
+      id: "haesim-ocean-app",
+      title: "해심(海深) - 해양생물 탐색 앱 UI/UX 디자인",
+      role: "UI/UX Designer",
+      period: "2026",
+      description:
+        "바다의 수심에 따른 해양생물 탐색과 정보 열람을 제공하는 모바일 앱 프로토타입 디자인",
+      deliverables: [
+        "모바일 앱 UI 디자인 및 프로토타이핑",
+        "서비스 기획 및 사용자 플로우 설계",
+        "수심별 해양생물 탐색 화면",
+        "해양생물 상세 정보 및 도감 화면",
+        "컬러 시스템 및 UI 컴포넌트 디자인",
+      ],
+      images: [
+        "/images/design/haesim_flow.png",
+        "/images/design/haesim_main.png",
+        "/images/design/haesim_explore.png",
+        "/images/design/haesim_detail.png",
+      ],
+      tags: ["Figma", "UI/UX Design", "Prototyping", "Mobile App"],
+      link: "https://www.figma.com/proto/fnRma9tPLFRWckPMXMB3vB/20240960_%ED%97%88%EC%9C%A4%EC%95%84_%EC%9B%B9%ED%8D%BC%EB%B8%94_%EC%B5%9C%EC%A2%85%EA%B3%BC%EC%A0%9C?node-id=0-1&t=byjc0kA0e1EXCbKZ-1",
     },
   ] as DesignWork[],
 
