@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import Image from "next/image";
-import { CheckCircle2, ZoomIn } from "lucide-react";
+import { CheckCircle2, ZoomIn, ExternalLink } from "lucide-react";
 import { DesignWork } from "@/data/profile";
 import SpotlightCard from "@/components/SpotlightCard";
 import ImageGalleryModal from "@/components/ImageGalleryModal";
@@ -151,15 +151,33 @@ export default function DesignTabContent({ works }: { works: DesignWork[] }) {
               </div>
             </div>
 
-            <div className="flex flex-wrap gap-1.5 pt-1">
-              {work.tags.map((tag) => (
-                <span
-                  key={tag}
-                  className="text-[11px] px-2 py-0.5 rounded bg-[#101b33] text-slate-400 border border-[#1e2b48]"
+            <div className="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-[#1e2942]/60">
+              <div className="flex flex-wrap items-center gap-1.5">
+                {work.tags.map((tag) => (
+                  <span
+                    key={tag}
+                    className="text-[11px] px-2 py-0.5 rounded bg-[#101b33] text-slate-400 border border-[#1e2b48]"
+                  >
+                    #{tag}
+                  </span>
+                ))}
+              </div>
+
+              {work.link && (
+                <a
+                  href={work.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-lg shrink-0
+                    bg-[#ff8f3d]/10 border border-[#ff8f3d]/30
+                    text-[#ff8f3d] text-xs sm:text-sm font-medium
+                    hover:bg-[#ff8f3d]/20 hover:border-[#ff8f3d]/60
+                    transition-all duration-200"
                 >
-                  #{tag}
-                </span>
-              ))}
+                  View Project
+                  <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+              )}
             </div>
           </SpotlightCard>
         ))}
